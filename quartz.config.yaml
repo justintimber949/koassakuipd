@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: justintimber949.github.io/bukusakuipd
+  baseUrl: justintimber949.github.io/koassakuipd
   ignorePatterns:
     - private
     - templates
